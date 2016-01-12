@@ -5,13 +5,9 @@ Home, Meny, Deals, Contacts, About
 
 ######Homemeny
 
-Kort om restaurangen, länk till "about" sidan. 
-__
-Nyheter
-__
-Sociala medier
-__
-Evenemang
-__
+* Kort om restaurangen, länk till "about" sidan. 
+* Nyheter
+* Sociala medier
+* Evenemang
 
 
