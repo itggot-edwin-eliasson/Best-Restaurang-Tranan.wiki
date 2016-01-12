@@ -34,6 +34,7 @@ Bockra Singra lever ensam i en lägenhet i centrala staden och spenderar stora d
 Bockras mål är att hitta någonstans där han kan äta och om möjligt kunna få prova på spel gratis.
 
 #### Scenarios
+
 ##### Adilf Hotler
 
 Adilf Hotler sätter sig vi dator och börjar leta efter en lämplig restaurang för morgondagen. Han hittar restaurang Tranans hemsida och klickar på den. Han ser att den har ett “Fallout” tema och blir intresserad, men han bryr sig inte för mycket. Det ända han bryr sig om är att snabbt hitta menyn, så han kan bestämma om restaurangen är något att ha eller inte. Han ser en knapp på framsidan som säger “meny”, han klickar på den och sidan laddar. En ordnad lista kommer upp med alla rätter, ordnade efter förrätt, huvud rätt och efter rätt. Det finns även mindre kolumner med till exempel kyckling rätter, biff rätter och vegetariska rätter. 
