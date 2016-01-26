@@ -36,6 +36,18 @@ ______________________________________________________________
 #####Homepage
 ![Homepage](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0451.JPG)
 
+Fram sidan har samma "header" som alla sidor. "Headern" Har sex olika alternativ:
+* Home
+* Meny
+* Deals
+* Contacts
+* About
+"Headern" ska ha våra logotp uppe till höger, logotypen är en varningsskylt för radioaktivt avfall med tranan framför. De olika alternativen ska vara i en grönaktig färg och längst till höger så ska det finnas en bild av den välkända "Vault-boy".
+
+Framsidan har en lite ruta till höger där att den viktigaste informationen står, som öppettider och telefonnummer. Den ska dock vara väldigt simpel. De stora mängderna information finns under "contacts".  
+
+Utöver detta så ska allt som man kan vilja vet om restaurangen finnas i nedkortat format. Det ska finnas möjlighet att kunna ta sig till någon av de andra sidorna genom att klicka på ett visa mer alternativ under respektive sammanfattning. Allt detta ska ha en "sönderfallen" känsla, inga jätte färgglada färger, det ska få en att känna som om man är i en värld där jorden blivit förstörd av atombomber.
+
 #####Meny
 ![Meny](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0452.JPG)
 
