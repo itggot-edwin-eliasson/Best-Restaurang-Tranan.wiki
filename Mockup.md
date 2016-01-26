@@ -32,3 +32,16 @@ Home, Meny, Deals, Contacts, About
 * Special erbjudanden
 * Nya rätter
 
+______________________________________________________________
+#####Homepage
+![Homepage](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0451.JPG)
+
+#####Meny
+![Meny](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0452.JPG)
+
+#####Deals-site
+![Deals-site](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0453.JPG)
+
+#####Contact-site
+![Contact-site](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0454.JPG)
+
