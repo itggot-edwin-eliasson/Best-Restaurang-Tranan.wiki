@@ -36,14 +36,14 @@ ______________________________________________________________
 #####Homepage
 ![Homepage](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0451.JPG)
 
-Fram sidan har samma "header" som alla sidor. "Headern" Har sex olika alternativ:
+Framsidan har samma "header" som alla sidor. "Headern" Har sex olika alternativ:
 * Home
 * Meny
 * Deals
 * Contacts
 * About
 
-"Headern" ska ha våra logotp uppe till höger, logotypen är en varningsskylt för radioaktivt avfall med tranan framför. De olika alternativen ska vara i en grönaktig färg och längst till höger så ska det finnas en bild av den välkända "Vault-boy".
+"Headern" ska ha våra logotyp uppe till höger, logotypen är en varningsskylt för radioaktivt avfall med tranan framför. De olika alternativen ska vara i en grönaktig färg och längst till höger så ska det finnas en bild av den välkända "Vault-boy".
 
 Framsidan har en lite ruta till höger där att den viktigaste informationen står, som öppettider och telefonnummer. Den ska dock vara väldigt simpel. De stora mängderna information finns under "contacts".  
 
@@ -53,11 +53,21 @@ Utöver detta så ska allt som man kan vilja vet om restaurangen finnas i nedkor
 ![Meny](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0452.JPG)
 
 På menysidan är alla rätter indelade i olika “kategorier” så att säga. De ligger under förrätter, huvudrätter, efterrätter, tillbehör och drickor. De två senare av dem finns inte på bilden, men är något som vi kommer lägga till senare. Dessa kategorier går att hitta och välja bredvid listan av rätter för att kunna hoppa till början av den delen. Rätterna sorterade som vegetariska rätter, kycklingrätter m.m. I menyn kan man se bilder på rätten och bredvid detta namnet på rätten, en kort beskrivning av den och priset. (Pris går inte att se på bilden.)
+
+Meny-sidan följer C.R.A.P lagen rätt bra. De rätter som har med varandra att göra ligger under samma del. Det finns också ett mönster som upprepas, om man bortser från rad 3 där vi hade en liten variation för att se hur det skulle se ut, och det mesta är kopplat till varandra.
+
 #####Deals-site
 ![Deals-site](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0453.JPG)
+
+Deals-siten skiljer sig lite från de anda sidorna. Den ska ge inutionen av att erbjudandena som man läser sitter på reklam skyltar som sticker ur från sidan(billboards). 
+
+Vi ville göra något nytt, alla våra andra sidor är ju nämligen rätt lite men det behövde ju fortfarande höra ihop och vara relevant till ämnet så då kom vi upp det stora reklamskyltar. Detta även för att uppfylla kriteriet Contrast i CRAP reklerna.
 
 #####Contact-site
 ![Contact-site](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0454.JPG)
 
+
+
 #####About
 ![About](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0455.JPG)
+
