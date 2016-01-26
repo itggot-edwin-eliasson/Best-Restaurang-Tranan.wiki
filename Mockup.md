@@ -61,7 +61,7 @@ Meny-sidan följer C.R.A.P lagen rätt bra. De rätter som har med varandra att 
 
 Deals-siten skiljer sig lite från de anda sidorna. Den ska ge inutionen av att erbjudandena som man läser sitter på reklam skyltar som sticker ur från sidan(billboards). 
 
-Vi ville göra något nytt, alla våra andra sidor är ju nämligen rätt lite men det behövde ju fortfarande höra ihop och vara relevant till ämnet så då kom vi upp det stora reklamskyltar. Detta även för att uppfylla kriteriet Contrast i CRAP reklerna.
+Vi ville göra något nytt, alla våra andra sidor är ju nämligen rätt lite men det behövde ju fortfarande höra ihop och vara relevant till ämnet så då kom vi upp det stora reklamskyltar. Detta även för att uppfylla kriteriet Contrast i CRAP reglerna. Detta innebär att sidan ger personen en situation som hen är van vid.
 
 #####Contact-site
 ![Contact-site](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0454.JPG)
