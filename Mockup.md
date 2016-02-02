@@ -75,4 +75,4 @@ På våran "about" sida så har vi valt att låta informationen ligga i fält so
 
 Alla de olika sakerna som man kan läsa om på sidan ska även finnas i en meny till höger som på just denna sidan hänger ihop med hedern. 
 
-Sidan ska inehåller infprmation om ägare, fakta om restaurangen, fakta om Fallout och om "Try Fallout4".
+Sidan ska innehåller information om ägare, fakta om restaurangen, fakta om Fallout och om "Try Fallout4".
