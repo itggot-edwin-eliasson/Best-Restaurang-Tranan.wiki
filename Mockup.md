@@ -66,8 +66,13 @@ Vi ville göra något nytt, alla våra andra sidor är ju nämligen rätt lite m
 #####Contact-site
 ![Contact-site](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0454.JPG)
 
-
+På “contact”-sidan finns allt man skulle behöva veta för att hitta till restaurangen eller få tag i personal där. Den är uppdelad i delar av adress, där där adressen till restaurangen, telefonnummer, för att få tag i personal, mejladress, för andra frågor eller möjlig bokning, m.m. följt av bilder på restaurangen.
 
 #####About
 ![About](https://raw.githubusercontent.com/itggot-edwin-eliasson/Best-Restaurang-Tranan/master/Misc/IMG_0455.JPG)
 
+På våran "about" sida så har vi valt att låta informationen ligga i fält som ser ut som mappar. Detta får den att se ut som om man håller på att slå upp något vilket man på sätt och vis gör. Detta hoppas vi ska ge en bekant miljö där användaren känner sig hemma.
+
+Alla de olika sakerna som man kan läsa om på sidan ska även finnas i en meny till höger som på just denna sidan hänger ihop med hedern. 
+
+Sidan ska inehåller infprmation om ägare, fakta om restaurangen, fakta om Fallout och om "Try Fallout4".
